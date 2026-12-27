@@ -1,0 +1,16 @@
+{
+  "name": "meu-google-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A chatbot wrapper with selectable OpenRouter and GitHub Copilot providers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@microsoft/copilot-sdk": "^2.0.16",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.104.0"
+  }
+}

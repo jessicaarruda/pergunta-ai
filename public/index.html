@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <title>PerguntaAí</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <header class="brand">
+        <a class="brand-name" href="/" aria-label="Google Copilot, início">
+          <span class="brand-primary">Pergunta</span>
+          <span class="brand-secondary">Aí</span>
+        </a>
+        <p class="tagline">O que você gostaria de saber?</p>
+      </header>
+
+      <section class="chat" aria-label="Conversa">
+        <div id="conversation" class="conversation" aria-live="polite"></div>
+        <p id="status" class="status" role="status" hidden>Pensando...</p>
+      </section>
+
+      <div class="provider-picker">
+        <label for="provider">Provedor de IA</label>
+        <select id="provider" name="provider">
+          <option value="openrouter">OpenRouter</option>
+          <option value="copilot">GitHub Copilot</option>
+        </select>
+      </div>
+
+      <form id="chat-form" class="search-form">
+        <label class="sr-only" for="prompt">Digite sua pergunta</label>
+        <input
+          id="prompt"
+          name="prompt"
+          type="text"
+          maxlength="500"
+          placeholder="Pergunte qualquer coisa"
+          autocomplete="off"
+          required
+        >
+        <button id="submit-button" type="submit">Pesquisar</button>
+      </form>
+
+      <footer class="footer">O Pergunta Aí pode cometer erros. Verifique informações importantes.</footer>
+    </main>
+  </body>
+</html>
